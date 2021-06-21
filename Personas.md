@@ -25,7 +25,7 @@ El target de personas a las que se dirige este proyectos son:
 - Rutina diaria: Todos los días va al trabajo hasta las 6 que vuelve a casa, aprovecha para ir al gimnasio más cercano y luego se tira casi toda la noche jugando online con sus amigos. Los fin de semana se los pasa también jugando videojuegos y saliendo con sus amigos para ir a una terraza a charlar y tomar algo o para salir de fiesta a alguna discoteca
 
 
-# Nombre: Jose Antonio Rodríguez
+# Jose Antonio Rodríguez
 
 - Ocupación: Autónomo
 - Edad: 43
